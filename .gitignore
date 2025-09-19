@@ -1,2 +1,6 @@
 venv
 roadmap
+
+.pyc
+
+__pycache__
