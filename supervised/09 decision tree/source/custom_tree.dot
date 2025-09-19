@@ -1,0 +1,123 @@
+digraph {
+	graph [bb="0,0,587,453.5",
+		nodesep=0.7,
+		rankdir=TB,
+		ranksep=0.5,
+		splines=false
+	];
+	node [label="\N"];
+	0	[fillcolor="#4682B4",
+		height=1.0278,
+		label="petal length (cm) <= 1.90
+gini: 0.653
+samples: 150
+values: [50, 50, 50]",
+		pos="174.5,416.5",
+		shape=rectangle,
+		style="rounded,filled",
+		width=2.191];
+	1	[fillcolor="#FFD700",
+		height=1.0278,
+		label="gini: 0.0
+samples: 50
+values: [50, 0, 0]
+class: setosa",
+		pos="134.5,290",
+		shape=rectangle,
+		style="rounded,filled",
+		width=1.5139];
+	0 -> 1	[label=True,
+		lp="169.64,353.25",
+		pos="e,146.12,327.18 162.82,379.15 158.67,366.24 153.94,351.52 149.55,337.85"];
+	2	[fillcolor="#FF8C00",
+		height=1.0278,
+		label="petal width (cm) <= 1.70
+gini: 0.485
+samples: 100
+values: [0, 50, 50]",
+		pos="316.5,290",
+		shape=rectangle,
+		style="rounded,filled",
+		width=2.1493];
+	0 -> 2	[label=False,
+		lp="268.25,353.25",
+		pos="e,275.24,327.18 215.95,379.15 231.85,365.22 250.15,349.18 266.74,334.63"];
+	3	[fillcolor="#4682B4",
+		height=1.0278,
+		label="petal length (cm) <= 4.90
+gini: 0.155
+samples: 54
+values: [0, 49, 5]",
+		pos="196.5,163.5",
+		shape=rectangle,
+		style="rounded,filled",
+		width=2.191];
+	2 -> 3	[label=True,
+		lp="276.43,226.75",
+		pos="e,231.37,200.68 281.47,252.65 268.28,238.98 253.14,223.26 239.32,208.93"];
+	6	[fillcolor="#FFFFFF",
+		height=1.0278,
+		label="petal length (cm) <= 4.80
+gini: 0.042
+samples: 46
+values: [0, 1, 45]",
+		pos="404.5,163.5",
+		shape=rectangle,
+		style="rounded,filled",
+		width=2.191];
+	2 -> 6	[label=False,
+		lp="380.02,226.75",
+		pos="e,378.93,200.68 342.19,252.65 351.68,239.23 362.55,223.85 372.53,209.74"];
+	4	[fillcolor="#228B22",
+		height=1.0278,
+		label="gini: 0.0
+samples: 48
+values: [0, 47, 1]
+class: versicolor",
+		pos="54.5,37",
+		shape=rectangle,
+		style="rounded,filled",
+		width=1.5139];
+	3 -> 4	[label=True,
+		lp="146.75,100.25",
+		pos="e,95.76,74.175 155.05,126.15 139.15,112.22 120.85,96.176 104.26,81.628"];
+	5	[fillcolor="#FFD700",
+		height=1.0278,
+		label="gini: 0.2
+samples: 6
+values: [0, 2, 4]
+class: virginica",
+		pos="210.5,37",
+		shape=rectangle,
+		style="rounded,filled",
+		width=1.4201];
+	3 -> 5	[label=False,
+		lp="218.59,100.25",
+		pos="e,206.43,74.175 200.59,126.15 202.02,113.37 203.66,98.811 205.19,85.26"];
+	7	[fillcolor="#AD12AD",
+		height=1.0278,
+		label="gini: 0.0
+samples: 3
+values: [0, 1, 2]
+class: virginica",
+		pos="376.5,37",
+		shape=rectangle,
+		style="rounded,filled",
+		width=1.4201];
+	6 -> 7	[label=True,
+		lp="404.93,100.25",
+		pos="e,384.64,74.175 396.33,126.15 393.45,113.37 390.18,98.811 387.13,85.26"];
+	8	[fillcolor="#228B22",
+		height=1.0278,
+		label="gini: 0.0
+samples: 43
+values: [0, 0, 43]
+class: virginica",
+		pos="532.5,37",
+		shape=rectangle,
+		style="rounded,filled",
+		width=1.5139];
+	6 -> 8	[label=False,
+		lp="490.41,100.25",
+		pos="e,495.31,74.175 441.87,126.15 456.06,112.35 472.39,96.471 487.23,82.029"];
+}
